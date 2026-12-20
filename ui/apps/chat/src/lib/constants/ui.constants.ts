@@ -6,9 +6,11 @@ import {
 	SHORTCUT_SETTINGS
 } from './keyboard-shortcuts.constants';
 import { ROUTES } from './routes.constants';
+import Activity from '@lucide/svelte/icons/activity';
 import Plus from '@lucide/svelte/icons/plus';
 import Search from '@lucide/svelte/icons/search';
 import Settings from '@lucide/svelte/icons/settings';
+import { resolve } from '$app/paths';
 import { SidebarAction, ToolSource } from '#lib/enums/index.ts';
 import type { DesktopIconStripItem } from '#lib/types/index.ts';
 
@@ -185,6 +187,12 @@ export const SIDEBAR_ACTIONS_ITEMS: DesktopIconStripItem[] = [
 		icon: MODEL_ICON,
 		keys: SHORTCUT_MODELS,
 		tooltip: 'Models'
+	},
+	{
+		activeRouteId: ROUTES.MONITOR,
+		icon: Activity,
+		route: resolve(ROUTES.MONITOR),
+		tooltip: 'Monitor'
 	},
 	{
 		action: SidebarAction.SETTINGS,

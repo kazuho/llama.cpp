@@ -47,6 +47,7 @@
 	import { buildConversationTree, hapticTap, remToPx } from '#lib/utils/index.ts';
 	import { goto } from '#lib/utils/navigation.ts';
 	import { resolve } from '$app/paths';
+	import Activity from '@lucide/svelte/icons/activity';
 	import { page } from '$app/state';
 	import { tick, untrack } from 'svelte';
 	import { SvelteSet } from 'svelte/reactivity';
@@ -748,7 +749,7 @@
 				<!-- a phone keeps its own keys pinned under the conversations: Settings to the left
 				     corner, New chat to the right; on a wider screen those actions sit at the top of the
 				     sidebar with the rest -->
-				{#if isOnMobile}
+					{#if isOnMobile}
 					<div class="flex shrink-0 items-center justify-between px-2 pb-safe-3">
 						<ActionIcon
 							ariaLabel={SIDEBAR_KEYS_TEXT.SETTINGS}
@@ -758,6 +759,18 @@
 							onclick={() => {
 								hapticTap();
 								handleSidebarAction(SidebarAction.SETTINGS);
+							}}
+							size="lg"
+						/>
+
+						<ActionIcon
+							ariaLabel={SIDEBAR_KEYS_TEXT.MONITOR}
+							class="matte-key size-12 rounded-full! bg-card! hover:bg-card! dark:bg-muted-foreground/15! dark:hover:bg-muted-foreground/15!"
+							icon={Activity}
+							iconSize="size-5"
+							onclick={() => {
+								hapticTap();
+								navigateBehind(() => goto(resolve(ROUTES.MONITOR)));
 							}}
 							size="lg"
 						/>

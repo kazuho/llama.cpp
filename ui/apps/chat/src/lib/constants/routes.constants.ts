@@ -20,6 +20,8 @@ export const ROUTES = {
 	CHAT: '/(chat)/chat/[id]',
 	/** Models manager. */
 	MODELS: '/models',
+	/** Live engine monitor: state, throughput and recent requests. */
+	MONITOR: '/monitor',
 	/** Search — mobile-only full-page conversation search. */
 	SEARCH: '/search',
 	/** Settings - a page on a phone, a dialog elsewhere. */

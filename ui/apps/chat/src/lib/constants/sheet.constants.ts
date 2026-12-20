@@ -82,5 +82,6 @@ export const SETTINGS_SHEET_THEMES = [
 /** Labels of the phone sidebar's pinned keys. */
 export const SIDEBAR_KEYS_TEXT = {
 	NEW_CHAT: 'New chat',
-	SETTINGS: 'Settings'
+	SETTINGS: 'Settings',
+	MONITOR: 'Monitor'
 } as const;

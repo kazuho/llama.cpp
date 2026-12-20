@@ -46,6 +46,8 @@ export const USER_OVERRIDES_LOCALSTORAGE_KEY = `${STORAGE_APP_NAME}.userOverride
 export const DISMISSED_RECOMMENDED_MCP_SERVERS_LOCALSTORAGE_KEY = `${STORAGE_APP_NAME}.dismissedRecommendedMcpServers`;
 
 /** Key prefix for per-conversation resumable stream state, conversationId is appended */
+export const MONITOR_DROPS_ENABLED_LOCALSTORAGE_KEY = `${STORAGE_APP_NAME}.monitor.drops.enabled`;
+
 export const STREAM_RESUME_LOCALSTORAGE_KEY_PREFIX = `${STORAGE_APP_NAME}.streamResume.`;
 
 // Deprecated old key names (kept for backward compat while users migrate)
